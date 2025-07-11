@@ -20,7 +20,7 @@ The flag is in the format PICOCTF{}
 ***
 เราจะถอดรหัสเลขบนภาพ โดยการนำตัวเลขที่ให้มาในภาพ ไป Decode ด้วยรหัส A1Z26 จะได้ Flag 
 
-แนะนำให้ใช้เว็บ [https://cyberchef.org/](Cyberchef) 
+แนะนำให้ใช้เว็บ CyberChef
 
 ![image](https://github.com/user-attachments/assets/d8a003b3-5a02-4ac2-aae8-d2e68e32233e)
 
